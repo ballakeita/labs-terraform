@@ -1,5 +1,10 @@
-.terraform/*
-.tfstate*
-.tfstate.*
-*.tfplan*
-.auto.tfvars
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.auto.tfvars
+
+# Fichiers générés par les ateliers
+message.txt
